@@ -161,16 +161,21 @@
         <p class="text-black/80 text-lg font-bold uppercase tracking-widest mb-12">
             SOLICITE SU DIAGNÓSTICO EJECUTIVO HOY Y RECÍBALO EN 48 HORAS.
         </p>
-        <form class="max-w-md mx-auto space-y-4">
-            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" placeholder="Nombre del prospecto" type="text"/>
-            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" placeholder="Empresa" type="text"/>
-            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" placeholder="Teléfono" type="tel"/>
-            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" placeholder="Correo electrónico" type="email"/>
+        <form action="https://api.web3forms.com/submit" method="POST" class="max-w-md mx-auto space-y-4">
+            <input type="hidden" name="access_key" value="7d707c1f-0a35-484f-8646-89fea1bf8e09">
+    
+            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" name="Nombre" placeholder="Nombre del prospecto" type="text" required/>
+            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" name="Empresa" placeholder="Empresa" type="text" required/>
+            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" name="Telefono" placeholder="Teléfono" type="tel" required/>
+            <input class="w-full px-6 py-4 bg-white border-none text-black font-medium placeholder:text-slate-400" name="Email" placeholder="Correo electrónico" type="email" required/>
+    
+            <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
             <button class="w-full py-5 bg-black text-primary font-display font-bold text-xl uppercase tracking-widest hover:bg-slate-900 transition-colors" type="submit">
                 EMPEZAR DIAGNÓSTICO
             </button>
-            <p class="text-[10px] text-black/60 font-bold uppercase tracking-[0.2em] mt-4">CUPOS LIMITADOS POR MES</p>
         </form>
+        
     </div>
 </section>
 
@@ -186,4 +191,5 @@
 </footer>
 
 </body>
+
 </html>
